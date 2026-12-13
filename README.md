@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Naseemabee M 👋
 
-<!--
-**naseemabeemuhammed-bit/naseemabeemuhammed-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Full Stack Developer
 
-Here are some ideas to get you started:
+I'm interested in building responsive web applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Python
+- Django
+- React.js
+- JavaScript
+- HTML & CSS
+- MySQL
+
+### 🚀 Projects
+- Hospital Management System
+- Cab Booking System
+- Food Delivery System
+- Quiz Master
+
+### 🔗 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/naseemabee-m/)
+- [GitHub](https://github.com/naseemabeemuhammed-bit)
